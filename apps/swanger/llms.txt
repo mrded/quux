@@ -16,6 +16,7 @@ requests.
 
 ## Links
 
-- [Website and Mac App Store](https://quux.ltd/apps/swanger)
+- [Website](https://quux.ltd/apps/swanger)
+- [Mac App Store](https://apps.apple.com/us/app/swanger/id6827726262)
 - [Support](https://quux.ltd/apps/swanger/support)
 - [Privacy policy](https://quux.ltd/apps/swanger/privacy)
