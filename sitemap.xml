@@ -2,35 +2,46 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://quux.ltd/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://quux.ltd/apps/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://quux.ltd/apps/swanger/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://quux.ltd/apps/swanger/support</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://quux.ltd/apps/swanger/privacy</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://quux.ltd/apps/tit4tat/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://quux.ltd/apps/tit4tat/support</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://quux.ltd/apps/tit4tat/privacy</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://quux.ltd/apps/gibl/</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://quux.ltd/apps/gibl/support</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://quux.ltd/apps/gibl/privacy</loc>
+    <lastmod>2026-12-08</lastmod>
   </url>
 </urlset>

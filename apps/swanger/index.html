@@ -4,7 +4,21 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Swanger is an OpenAPI schema viewer for macOS. Open an OpenAPI 3.0 or 3.1 file and explore every request and response body as an interactive block diagram." />
-    <title>Swanger</title>
+    <title>Swanger – OpenAPI Schema Viewer for macOS</title>
+    <link rel="canonical" href="https://quux.ltd/apps/swanger/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Quux Ltd" />
+    <meta property="og:title" content="Swanger – OpenAPI Schema Viewer for macOS" />
+    <meta property="og:description" content="Swanger is an OpenAPI schema viewer for macOS. Open an OpenAPI 3.0 or 3.1 file and explore every request and response body as an interactive block diagram." />
+    <meta property="og:url" content="https://quux.ltd/apps/swanger/" />
+    <meta property="og:image" content="https://quux.ltd/apps/swanger/icon-512.png" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "SoftwareApplication", "operatingSystem": "macOS 15 or later", "applicationCategory": "DeveloperApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "downloadUrl": "https://apps.apple.com/us/app/swanger/id6827726262", "name": "Swanger", "url": "https://quux.ltd/apps/swanger/", "description": "Swanger is an OpenAPI schema viewer for macOS. Open an OpenAPI 3.0 or 3.1 file and explore every request and response body as an interactive block diagram.", "image": "https://quux.ltd/apps/swanger/icon-512.png", "publisher": {"@type": "Organization", "name": "Quux Ltd", "url": "https://quux.ltd/"}}
+    </script>
     <style>
       body {
         font-family: Arial, sans-serif;
@@ -32,9 +46,18 @@
       footer a {
         color: #666;
       }
+      nav {
+        margin-bottom: 2rem;
+        font-size: 0.875rem;
+      }
+      nav a {
+        color: #333;
+      }
     </style>
   </head>
   <body>
+    <nav><a href="/">Quux Ltd</a> / <a href="/apps/">Apps</a></nav>
+
     <h1>Swanger</h1>
     <p>OpenAPI schema viewer for macOS.</p>
 
@@ -46,18 +69,18 @@
 
     <h2>Schemas as diagrams</h2>
     <p>Every request and response body schema becomes a block diagram you can open up card by card. The inspector spells out each field's rules in plain English.</p>
-    <img class="screenshot" src="screenshots/diagram-light.png" width="1712" height="1012" loading="lazy"
-      alt="A request schema's diagram: the NewOrder card with its customer, lines and payment cards open, and the inspector showing the sku field's pattern" />
+    <picture><source srcset="screenshots/diagram-light.webp" type="image/webp" /><img class="screenshot" src="screenshots/diagram-light.png" width="1712" height="1012" loading="lazy"
+      alt="A request schema's diagram: the NewOrder card with its customer, lines and payment cards open, and the inspector showing the sku field's pattern" /></picture>
 
     <h2>See what's shared</h2>
     <p>The overview has a card for each request and response schema, and a grid of the shared fragments (<code>components/schemas</code>) each one is built from.</p>
-    <img class="screenshot" src="screenshots/overview-light.png" width="1712" height="1012" loading="lazy"
-      alt="The overview: a card for each request schema, and a grid of which shared fragments each schema uses" />
+    <picture><source srcset="screenshots/overview-light.webp" type="image/webp" /><img class="screenshot" src="screenshots/overview-light.png" width="1712" height="1012" loading="lazy"
+      alt="The overview: a card for each request schema, and a grid of which shared fragments each schema uses" /></picture>
 
     <h2>Try it</h2>
     <p>Paste a JSON payload and Swanger checks it against the schema, explaining in plain English what's wrong.</p>
-    <img class="screenshot" src="screenshots/try-it-light.png" width="1800" height="1104" loading="lazy"
-      alt="Try it: a refund payload in the editor, with three issues listed under it" />
+    <picture><source srcset="screenshots/try-it-light.webp" type="image/webp" /><img class="screenshot" src="screenshots/try-it-light.png" width="1800" height="1104" loading="lazy"
+      alt="Try it: a refund payload in the editor, with three issues listed under it" /></picture>
 
     <h2>Not an API explorer</h2>
     <p>Swanger shows schemas only. It has no endpoint list, parameters, servers or auth, and it never sends requests. It reads <code>paths</code> only to find which schemas are request and response bodies.</p>
